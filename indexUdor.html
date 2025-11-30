@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UDOR</title>
+    <!-- Bootstrap CSS CDN: Permite cargar los estilos de Bootstrap de forma remota. -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="assets/css/udor.css">
+</head>
+<body>
+
+    <!-- HEADER: Elemento semántico que contiene la navegación -->
+    <header>
+        <!-- NAV COMPONENT (Barra de navegación de Bootstrap) -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top">
+            <div class="container">
+                <!-- Utilidad Bootstrap: fw-bold (font weight bold), text-primary (color) -->
+                <a class="navbar-brand fw-bold text-primary" href="indexUdor.html">UDOR Telas Cartaena</a>
+                <!-- Toggler (botón de menú hamburguesa) para diseño móvil (RESPONSIVE) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <!-- Utilidad: ms-auto (margin start auto) para mover los enlaces a la derecha -->
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="indexUdor.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <!-- BOTÓN DEL CARRITO: position-relative es clave para posicionar el Badge -->
+                            <a class="nav-link btn btn-sm btn-outline-primary ms-lg-3 position-relative" href="carritoUdor.html" id="cart-link">
+                                <!-- Ícono SVG (no de Bootstrap, pero integrado) -->
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart me-1" viewBox="0 0 16 16">
+                                    <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM5 12.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5z"/>
+                                </svg>
+                                Carrito 
+                                <!-- BADGE COMPONENT: Contador del carrito. bg-danger (fondo rojo), rounded-pill (forma redonda) -->
+                                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-counter">
+                                    0
+                                    <span class="visually-hidden">Productos en el carrito</span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN: Contenido principal de la página (semántico) -->
+    <main class="container my-5">
+        <!-- Utilidades: my-5 (margin top/bottom 5) -->
+        <h1 class="text-center mb-4 text-secondary">Catálogo de Uniformes Escolares</h1>
+
+        <section class="mb-5">
+            <h2 class="text-center mb-4 text-primary">Colegios Todo el Litoral</h2>
+            
+            <!-- GRID SYSTEM DE BOOTSTRAP (RESPONSIVE) -->
+            <!-- row: define una fila. g-4: gap/espacio entre columnas 4. -->
+            <!-- row-cols-1: 1 columna en móvil (pantallas pequeñas) -->
+            <!-- row-cols-md-2: 2 columnas en tabletas (tamaño medio) -->
+            <!-- row-cols-lg-4: 4 columnas en escritorio (tamaño grande) -->
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4" id="catalogo-primaria">
+                <!-- Aquí se inyectarán las CARDS de productos desde scripts.js -->
+            </div>
+        </section>
+
+        <section class="text-center bg-light p-5 rounded-lg">
+            <!-- Utilidades: bg-light (fondo gris claro), p-5 (padding 5), rounded-lg (bordes redondeados) -->
+            <h2 class="h3 mb-3">Contactanos </h2>
+            <p>Calle Madrid 297 San Sebastián, Cartagena.</p>
+            <i class="bi bi-whatsapp"> +56 9 6653 3480</i>
+        </section>
+
+    </main>
+
+    <!-- FOOTER: Información básica de la tienda (semántico) -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <!-- Utilidades: bg-dark (fondo oscuro), text-white (texto blanco) -->
+            <p class="mb-1">&copy; Telas Cartagena. Todos los derechos reservados.</p>
+            <p class="small mb-0">Contacto: telas.cartagena@gmail.com | Tel: +56 9 1234 5678</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS CDN: Incluye todas las funcionalidades interactivas (como el Navbar toggler y los Toasts) SIN JQUERY. -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Script personalizado para interacción -->
+    <script src="assets/js/udor.js"></script>
+</body>
+</html>

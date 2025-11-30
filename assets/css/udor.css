@@ -1,0 +1,61 @@
+/* * Estilos CSS Personalizados para Uniformes Gala 
+ * Complementan los estilos de Bootstrap 5
+ */
+
+/* Tipografía */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #282829; /* Fondo gris claro */
+}
+
+/* Encabezados y Colores de Marca */
+.text-primary {
+    color: #007bff !important; /* Azul primario de Bootstrap */
+}
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    transition: background-color 0.3s, transform 0.3s;
+}
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+    transform: translateY(-1px);
+}
+.text-danger {
+    color: #dc3545 !important; /* Color para precios */
+}
+
+/* Tarjetas de Producto */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,.175) !important;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Formularios y Botones de Detalle de Producto */
+.form-control.rounded-pill, .form-select.rounded-pill {
+    border-radius: 50rem !important;
+}
+
+.btn-success.rounded-pill {
+    background-color: #28a745;
+    border-color: #28a745;
+    transition: transform 0.2s;
+}
+
+.btn-success.rounded-pill:hover {
+    background-color: #1e7e34;
+    border-color: #1e7e34;
+    transform: translateY(-2px);
+}

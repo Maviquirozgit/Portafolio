@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Producto - Uniforme Escolar</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="assets/css/udor.css">
+</head>
+<body>
+
+    <!-- HEADER: Barra de Navegación -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold text-primary" href="indexUdor.html">UNIFORMES GALA</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="indexUdor.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link btn btn-sm btn-outline-primary ms-lg-3" href="carritoUdor.html">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart me-1" viewBox="0 0 16 16">
+                                    <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM5 12.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5z"/>
+                                </svg>
+                                Carrito (<span id="cart-counter">0</span>)
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- MAIN: Contenido Principal (Detalle del Producto) -->
+    <main class="container my-5">
+        <article class="card shadow-lg border-0 rounded-lg">
+            <div class="row g-0">
+                
+                <!-- Columna de Imagen -->
+                <div class="col-md-6">
+                    <img src="https://placehold.co/800x600/003d6d/ffffff?text=Uniforme+A+Vista+Detalle" class="img-fluid rounded-start-lg w-100 h-100 object-fit-cover" alt="Imagen del Uniforme Escolar Modelo A">
+                </div>
+                
+                <!-- Columna de Información -->
+                <div class="col-md-6 p-4 p-md-5">
+                    <h1 class="card-title fw-bolder text-dark mb-2"></h1>
+                    <p class="text-muted mb-4">Colegio San Ignacio | Código: 1001-DEP</p>
+                    
+                    <p class="h2 text-danger fw-bold mb-4">$25.990 CLP</p>
+                    
+                    <section class="product-description mb-4">
+                        <h2 class="h5 fw-bold text-primary">Descripción</h2>
+                        <p class="text-secondary">Pantalón y polera deportiva de alta durabilidad, ideal para clases de educación física. Fabricado con tela transpirable de secado rápido. Incluye logo bordado del colegio. Disponible en tallas 6 a 18.</p>
+                        <ul class="list-unstyled small text-muted">
+                            <li><i class="bi bi-check-circle-fill text-success me-2"></i> Material: 100% Poliéster.</li>
+                            <li><i class="bi bi-check-circle-fill text-success me-2"></i> Colores: Azul marino y blanco.</li>
+                            <li><i class="bi bi-check-circle-fill text-success me-2"></i> Cuidado: Lavado en máquina con agua fría.</li>
+                        </ul>
+                    </section>
+
+                    <!-- Formulario de Selección de Talla (Para validación JS) -->
+                    <form id="add-to-cart-form">
+                        <div class="mb-3">
+                            <label for="product-size" class="form-label fw-bold">Selecciona la Talla</label>
+                            <select class="form-select rounded-pill" id="product-size" name="size" required>
+                                <option value="">-- Seleccionar Talla --</option>
+                                <option value="6">Talla 6 (S)</option>
+                                <option value="8">Talla 8 (M)</option>
+                                <option value="10">Talla 10 (L)</option>
+                                <option value="12">Talla 12 (XL)</option>
+                                <option value="14">Talla 14 (XXL)</option>
+                                <option value="16">Talla 16</option>
+                            </select>
+                            <div class="invalid-feedback">
+                                Por favor, selecciona una talla antes de continuar.
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="product-quantity" class="form-label fw-bold">Cantidad</label>
+                            <input type="number" id="product-quantity" class="form-control rounded-pill" value="1" min="1" required>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-success btn-lg w-100 shadow-sm rounded-pill">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-cart-plus-fill me-2" viewBox="0 0 16 16">
+                                <path d="M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.407-1.625A.5.5 0 0 0 2 1H.5zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0zm7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0zM9 5.5h-1V4h1v1.5zm1.5 0v-1h-3v1h3z"/>
+                            </svg>
+                            Agregar al Carrito
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- FOOTER: Información Básica de la Tienda -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <!-- Utilidades: bg-dark (fondo oscuro), text-white (texto blanco) -->
+            <p class="mb-1">&copy; Telas Cartagena Todos los derechos reservados.</p>
+            <p class="small mb-0">Contacto: telas.cartagena@gmail.com | Tel: +56 9 1234 5678</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS CDN (incluye Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Script personalizado para interacción -->
+    <script src="assets/js/udor.js"></script>
+</body>
+</html>
